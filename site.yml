@@ -1,0 +1,7 @@
+---
+- name: Configure a basic web tier
+  hosts: web
+  become: true
+  roles:
+    - baseline
+    - nginx
